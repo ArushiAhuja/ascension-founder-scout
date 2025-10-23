@@ -1,0 +1,5 @@
+{
+  "name": "Ascension Founder Scout",
+  "description": "A professional Founder Scouting Interface for VC analysts using the Google Gemini API with Search Grounding to discover and analyze potential founders.",
+  "requestFramePermissions": []
+}
